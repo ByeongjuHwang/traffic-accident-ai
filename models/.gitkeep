@@ -1,0 +1,9 @@
+# 빈 파일 - 학습된 모델 저장 위치
+#
+# 모델 파일:
+# - dispute_rf.joblib: 분쟁 위험도 RandomForest 모델
+# - dispute_rf.scaler.joblib: 분쟁 위험도 스케일러
+# - fraud_rf.joblib: 사기 의심 RandomForest 모델
+# - fraud_rf.scaler.joblib: 사기 의심 스케일러
+#
+# 모델은 처음 실행 시 자동으로 생성됩니다.
